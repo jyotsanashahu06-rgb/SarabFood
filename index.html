@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SARAB | Taste That Feels Like Home</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+
+    <div class="nav-container">
+
+        <a href="#home" class="logo">
+            SAR<span>AB</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav id="navMenu">
+
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#chefs">Chefs</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#reservation">Reservation</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+        <a href="#reservation" class="nav-button">
+            Book a Table
+        </a>
+
+    </div>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content reveal">
+
+        <p class="small-title">
+            WELCOME TO SARAB
+        </p>
+
+        <h1>
+            Good Food.
+            <br>
+            <span>Good Mood.</span>
+        </h1>
+
+        <p class="hero-text">
+            Fresh ingredients, beautiful flavors and memorable
+            moments — all served under one roof.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#menu" class="primary-btn">
+                Explore Menu
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="#reservation" class="outline-btn">
+                Reserve Table
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="scroll-down">
+        <span>Scroll Down</span>
+        <i class="fa-solid fa-arrow-down"></i>
+    </div>
+
+</section>
+
+
+<!-- ================= FEATURES ================= -->
+
+<section class="features">
+
+    <div class="feature-box">
+
+        <div class="feature-icon">
+            <i class="fa-solid fa-leaf"></i>
+        </div>
+
+        <div>
+            <h3>Fresh Ingredients</h3>
+            <p>Only quality ingredients go into our kitchen.</p>
+        </div>
+
+    </div>
+
+
+    <div class="feature-box">
+
+        <div class="feature-icon">
+            <i class="fa-solid fa-utensils"></i>
+        </div>
+
+        <div>
+            <h3>Expert Chefs</h3>
+            <p>Passion and creativity in every plate.</p>
+        </div>
+
+    </div>
+
+
+    <div class="feature-box">
+
+        <div class="feature-icon">
+            <i class="fa-solid fa-heart"></i>
+        </div>
+
+        <div>
+            <h3>Made With Love</h3>
+            <p>Every meal is prepared with care.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about section" id="about">
+
+    <div class="about-image reveal">
+
+        <img
+        src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=900&q=85"
+        alt="Restaurant food">
+
+        <div class="experience-box">
+
+            <strong>10+</strong>
+
+            <span>
+                Years of
+                <br>
+                Experience
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div class="about-content reveal">
+
+        <p class="section-label">OUR STORY</p>
+
+        <h2>
+            Where every meal
+            <span>tells a story.</span>
+        </h2>
+
+        <p>
+            At Sarab, we believe food is more than just something
+            you eat. It is an experience that brings people together.
+        </p>
+
+        <p>
+            Our kitchen combines traditional recipes with modern
+            ideas to create delicious dishes that feel familiar
+            yet exciting.
+        </p>
+
+        <div class="about-points">
+
+            <div>
+                <i class="fa-solid fa-check"></i>
+                <span>Fresh & locally sourced ingredients</span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-check"></i>
+                <span>Creative and delicious recipes</span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-check"></i>
+                <span>Warm and welcoming atmosphere</span>
+            </div>
+
+        </div>
+
+        <a href="#menu" class="dark-btn">
+            Discover More
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MENU ================= -->
+
+<section class="menu-section section" id="menu">
+
+    <div class="section-heading reveal">
+
+        <p class="section-label">OUR MENU</p>
+
+        <h2>
+            Taste something
+            <span>beautiful.</span>
+        </h2>
+
+        <p>
+            From comforting classics to creative favorites,
+            there is something for everyone.
+        </p>
+
+    </div>
+
+
+    <!-- FILTER BUTTONS -->
+
+    <div class="filter-buttons">
+
+        <button class="filter active" data-filter="all">
+            All
+        </button>
+
+        <button class="filter" data-filter="starter">
+            Starters
+        </button>
+
+        <button class="filter" data-filter="main">
+            Main Course
+        </button>
+
+        <button class="filter" data-filter="pizza">
+            Pizza
+        </button>
+
+        <button class="filter" data-filter="dessert">
+            Dessert
+        </button>
+
+    </div>
+
+
+    <!-- MENU CARDS -->
+
+    <div class="menu-grid">
+
+
+        <div class="food-card reveal" data-category="starter">
+
+            <div class="food-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1541014741259-de529411b96a?auto=format&fit=crop&w=700&q=85"
+                alt="Bruschetta">
+
+                <span class="price">₹220</span>
+
+            </div>
+
+            <div class="food-info">
+
+                <div class="food-title">
+                    <h3>Bruschetta</h3>
+                    <span>★★★★★</span>
+                </div>
+
+                <p>
+                    Toasted bread with tomato, basil and olive oil.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="food-card reveal" data-category="main">
+
+            <div class="food-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=85"
+                alt="Pasta">
+
+                <span class="price">₹390</span>
+
+            </div>
+
+            <div class="food-info">
+
+                <div class="food-title">
+                    <h3>Creamy Pasta</h3>
+                    <span>★★★★★</span>
+                </div>
+
+                <p>
+                    Creamy sauce, herbs and perfectly cooked pasta.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="food-card reveal" data-category="pizza">
+
+            <div class="food-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=700&q=85"
+                alt="Pizza">
+
+                <span class="price">₹450</span>
+
+            </div>
+
+            <div class="food-info">
+
+                <div class="food-title">
+                    <h3>Garden Pizza</h3>
+                    <span>★★★★★</span>
+                </div>
+
+                <p>
+                    Fresh vegetables, mozzarella and Italian herbs.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="food-card reveal" data-category="main">
+
+            <div class="food-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=85"
+                alt="Steak">
+
+                <span class="price">₹620</span>
+
+            </div>
+
+            <div class="food-info">
+
+                <div class="food-title">
+                    <h3>Grilled Steak</h3>
+                    <span>★★★★★</span>
+                </div>
+
+                <p>
+                    Tender grilled steak served with fresh vegetables.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="food-card reveal" data-category="starter">
+
+            <div class="food-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=85"
+                alt="Samosa">
+
+                <span class="price">₹180</span>
+
+            </div>
+
+            <div class="food-info">
+
+                <div class="food-title">
+                    <h3>Golden Samosa</h3>
+                    <span>★★★★★</span>
+                </div>
+
+                <p>
+                    Crispy pastry filled with a spicy potato mix.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="food-card reveal" data-category="dessert">
+
+            <div class="food-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=700&q=85"
+                alt="Dessert">
+
+                <span class="price">₹250</span>
+
+            </div>
+
+            <div class="food-info">
+
+                <div class="food-title">
+                    <h3>Sweet Delight</h3>
+                    <span>★★★★★</span>
+                </div>
+
+                <p>
+                    Soft, creamy and delicious dessert made fresh.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SPECIAL OFFER ================= -->
+
+<section class="offer">
+
+    <div class="offer-content reveal">
+
+        <p class="section-label">SPECIAL OFFER</p>
+
+        <h2>
+            A little more
+            <span>delicious.</span>
+        </h2>
+
+        <p>
+            Enjoy our chef's special dishes this week
+            with an exclusive discount.
+        </p>
+
+        <a href="#reservation" class="primary-btn">
+            Order Your Table
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+
+    <div class="offer-image">
+
+        <img
+        src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=85"
+        alt="Special food">
+
+        <div class="offer-badge">
+            <strong>30%</strong>
+            <span>OFF</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CHEFS ================= -->
+
+<section class="chefs section" id="chefs">
+
+    <div class="section-heading reveal">
+
+        <p class="section-label">OUR CHEFS</p>
+
+        <h2>
+            Meet the people
+            <span>behind the taste.</span>
+        </h2>
+
+    </div>
+
+
+    <div class="chef-grid">
+
+
+        <div class="chef-card reveal">
+
+            <div class="chef-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=700&q=85"
+                alt="Chef">
+
+                <div class="chef-social">
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <h3>Arjun Sharma</h3>
+            <p>Head Chef</p>
+
+        </div>
+
+
+        <div class="chef-card reveal">
+
+            <div class="chef-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=700&q=85"
+                alt="Chef">
+
+                <div class="chef-social">
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <h3>Priya Mehta</h3>
+            <p>Pastry Chef</p>
+
+        </div>
+
+
+        <div class="chef-card reveal">
+
+            <div class="chef-image">
+
+                <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmap7Cyc5Rqlu2MyN39HFqRTCqt2xNZ8TlEgRIe8_ABA&s=10"
+                alt="Chef">
+
+                <div class="chef-social">
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <h3>Rahul Verma</h3>
+            <p>Sous Chef</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= GALLERY ================= -->
+
+<section class="gallery-section section" id="gallery">
+
+    <div class="section-heading reveal">
+
+        <p class="section-label">OUR GALLERY</p>
+
+        <h2>
+            A feast for
+            <span>your eyes.</span>
+        </h2>
+
+    </div>
+
+
+    <div class="gallery">
+
+        <img
+        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85"
+        alt="Restaurant">
+
+        <img
+        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=85"
+        alt="Restaurant food">
+
+        <img
+        src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=85"
+        alt="Restaurant interior">
+
+        <img
+        src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=85"
+        alt="Dining">
+
+    </div>
+
+</section>
+
+
+<!-- ================= TESTIMONIAL ================= -->
+
+<section class="testimonial">
+
+    <div class="testimonial-content reveal">
+
+        <p class="section-label">CUSTOMER LOVE</p>
+
+        <div class="quote">
+            <i class="fa-solid fa-quote-left"></i>
+        </div>
+
+        <p id="testimonialText">
+            "The food was absolutely amazing. The atmosphere
+            was beautiful and the service was excellent."
+        </p>
+
+        <div class="customer">
+
+            <div class="customer-avatar">
+                AS
+            </div>
+
+            <div>
+                <h3 id="customerName">Aarav Singh</h3>
+                <span>Happy Customer</span>
+            </div>
+
+        </div>
+
+
+        <div class="testimonial-buttons">
+
+            <button id="prevTestimonial">
+                <i class="fa-solid fa-arrow-left"></i>
+            </button>
+
+            <button id="nextTestimonial">
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= RESERVATION ================= -->
+
+<section class="reservation section" id="reservation">
+
+    <div class="reservation-image">
+
+        <img
+        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85"
+        alt="Restaurant">
+
+    </div>
+
+
+    <div class="reservation-form reveal">
+
+        <p class="section-label">RESERVATION</p>
+
+        <h2>
+            Reserve your
+            <span>table.</span>
+        </h2>
+
+        <p>
+            Planning a dinner, celebration or special evening?
+            We would love to have you.
+        </p>
+
+
+        <form id="reservationForm">
+
+            <div class="form-row">
+
+                <div class="input-box">
+
+                    <label>Your Name</label>
+
+                    <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    required>
+
+                </div>
+
+
+                <div class="input-box">
+
+                    <label>Email</label>
+
+                    <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="input-box">
+
+                    <label>Date</label>
+
+                    <input
+                    type="date"
+                    id="date"
+                    required>
+
+                </div>
+
+
+                <div class="input-box">
+
+                    <label>Guests</label>
+
+                    <select id="guests">
+
+                        <option value="2">2 People</option>
+                        <option value="3">3 People</option>
+                        <option value="4">4 People</option>
+                        <option value="5">5 People</option>
+                        <option value="6">6 People</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="input-box">
+
+                <label>Message</label>
+
+                <textarea
+                id="message"
+                rows="4"
+                placeholder="Any special request?"></textarea>
+
+            </div>
+
+
+            <button type="submit" class="dark-btn">
+                Book My Table
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <p id="formMessage"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact section" id="contact">
+
+    <div class="section-heading reveal">
+
+        <p class="section-label">GET IN TOUCH</p>
+
+        <h2>
+            Come and
+            <span>say hello.</span>
+        </h2>
+
+    </div>
+
+
+    <div class="contact-grid">
+
+
+        <div class="contact-card reveal">
+
+            <div class="contact-icon">
+                <i class="fa-solid fa-location-dot"></i>
+            </div>
+
+            <h3>Our Location</h3>
+
+            <p>
+                123 Food Street,
+                <br>
+                Nagpur, Maharashtra
+            </p>
+
+        </div>
+
+
+        <div class="contact-card reveal">
+
+            <div class="contact-icon">
+                <i class="fa-solid fa-phone"></i>
+            </div>
+
+            <h3>Call Us</h3>
+
+            <p>
+                +91 98765 43210
+                <br>
+                +91 91234 56789
+            </p>
+
+        </div>
+
+
+        <div class="contact-card reveal">
+
+            <div class="contact-icon">
+                <i class="fa-solid fa-clock"></i>
+            </div>
+
+            <h3>Opening Hours</h3>
+
+            <p>
+                Monday - Sunday
+                <br>
+                11:00 AM - 11:00 PM
+            </p>
+
+        </div>
+
+
+        <div class="contact-card reveal">
+
+            <div class="contact-icon">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+
+            <h3>Email Us</h3>
+
+            <p>
+                hello@sarab.com
+                <br>
+                info@sarab.com
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-container">
+
+
+        <div class="footer-about">
+
+            <a href="#home" class="logo">
+                SAR<span>AB</span>
+            </a>
+
+            <p>
+                Fresh food, warm moments and flavors
+                worth remembering.
+            </p>
+
+            <div class="social-icons">
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#chefs">Chefs</a>
+            <a href="#reservation">Reservation</a>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>Information</h3>
+
+            <a href="#contact">Contact</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms</a>
+
+        </div>
+
+
+        <div class="footer-newsletter">
+
+            <h3>Newsletter</h3>
+
+            <p>
+                Subscribe for special offers and updates.
+            </p>
+
+            <form id="newsletterForm">
+
+                <input
+                type="email"
+                placeholder="Your email"
+                required>
+
+                <button type="submit">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        <p>
+            © <span id="year"></span> SARAB. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= BACK TO TOP ================= -->
+
+<button id="topBtn">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+
+<!-- Common JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
